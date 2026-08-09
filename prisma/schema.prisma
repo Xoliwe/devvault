@@ -41,3 +41,5 @@ model File {
   folderId    String?
   folder      Folder?  @relation(fields: [folderId], references: [id])
 }
+
+
